@@ -41,18 +41,16 @@ Grounded in Computer Software Engineering at BSUIR, where I combine CS fundament
 
 ## 🧰 Tech Stack
 
-**Languages**
-- Python
-  
-**Currently Exploring**
-- Pandas, NumPy
-- Matplotlib, Seaborn
-- Scikit-Learn
-- Jupyter Notebook
+**Languages:** Python, SQL, Java, C#, JavaScript / TypeScript
 
-**Basics**
-- SQL
-- Git & GitHub
+**Data & Analytics:** Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, PostgreSQL
+
+**Machine Learning:** Scikit-learn, HistGradientBoosting, Logistic Regression, Random Forest, Feature Engineering, Cross-Validation, Model Evaluation, ROC-AUC / F1, Cost-Sensitive Classification
+
+**Deep Learning:** TensorFlow, Keras, CNN, GAN
+
+**Infrastructure & Delivery:** FastAPI, Docker, REST APIs, Git, GitHub Actions, CI/CD, pytest, Linux (basics)
+
 
 ## 🎓 Education
 
