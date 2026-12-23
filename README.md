@@ -1,7 +1,7 @@
 <h1 align="center">Evgeniy Yaskevich</h1>
 
 <h3 align="center">
-Data scientist • CS student
+Data scientist • ML Engineer
 </h3>
 
 
