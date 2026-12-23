@@ -21,23 +21,23 @@ Data scientist • ML Engineer
 
 ## 💫 About Me
 
-I'm on a journey to become a Data Scientist. Currently building my foundation in mathematics, statistics, Python, and machine learning through hands-on projects and continuous learning.
+I design and ship data-driven solutions — from raw, messy datasets to leakage-safe pipelines, cost-aware model evaluation, and production-ready APIs. My focus is **tabular machine learning, exploratory data analysis, and end-to-end ML delivery**:
 
-I'm looking for an internship or junior position where I can grow, contribute, and learn from experienced people.
+- turning business questions into measurable ML objectives and choosing metrics that reflect real costs;
+- building reproducible pipelines with preprocessing, feature engineering, and proper train/validation/test separation;
+- comparing baselines against gradient boosting and tuning decision thresholds for business impact;
+- serving models as containerized REST services with tests, logging, and CI.
 
-What I'm focused on right now:
-- Learning Data Science and Machine Learning fundamentals
-- Practicing Python and data analysis
-- Building my first projects and portfolio
-- Understanding how real ML systems work
+Grounded in Computer Software Engineering at BSUIR, where I combine CS fundamentals with hands-on work on real datasets and production-style portfolio systems. Open to Data Science / ML Engineering opportunities.
 
-## 🚀 Current Focus
+## 🚀 What I Do
 
-- 📊 Data Analysis & Visualization
-- 🤖 Machine Learning Basics
-- 🐍 Python for Data Science
-- 📚 Mathematics & Statistics for ML
-- 🛠 Building my first portfolio projects
+| Area | Practice |
+|---|---|
+| **Data Engineering & EDA** | Cleaning, structural missingness handling, outlier treatment, feature engineering, correlation & segment analysis, leakage checks |
+| **Predictive Modeling** | Baselines, logistic regression, trees & gradient boosting, cross-validation, hyperparameter tuning, cost-sensitive thresholding |
+| **Production ML** | Scikit-learn `Pipeline`, FastAPI, Docker, `pytest`, GitHub Actions CI, reproducible artifacts |
+| **Deep Learning** | CNN and GAN architectures, TensorFlow / Keras, training & evaluation on image data |
 
 ## 🧰 Tech Stack
 
