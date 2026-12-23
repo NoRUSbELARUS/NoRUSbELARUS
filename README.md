@@ -57,7 +57,7 @@ What I'm focused on right now:
 ## 🎓 Education
 
 **BSUIR** — Belarusian State University of Informatics and Radioelectronics
-Faculty of Software Engineering, 4th year student, majoring in Software Engineering.
+Faculty of Software Engineering, majoring in Software Engineering.
 
 Combining coursework in computer science fundamentals with hands-on practice on real datasets and pet projects.
 
