@@ -39,7 +39,7 @@ Open to **Data Science / Machine Learning Engineer** opportunities. English: **C
 
 - **[Hotel Booking Cancellation Predictor](https://github.com/NoRUSbELARUS/hotel-booking-cancellation)** — Leakage-free `HistGradientBoosting` pipeline on 119k bookings (**ROC-AUC 0.947**). Cost-sensitive threshold tuning (FN:FP = 4:1) boosted recall to **93.7%** and cut expected revenue loss by **33.6%**. Deployed as a Dockerized **FastAPI** service with `pytest` and GitHub Actions CI.
 - **[Airbnb NYC 2019 — Data Analysis](https://github.com/NoRUSbELARUS/nyc-airbnb-eda)** — Cleaned 48,895 listings, engineered 6 derived features, and built 7 visualizations quantifying pricing drivers (**2.3×** borough and room-type gaps).
-- - **[Hotel Review Sentiment & Aspect Analysis](https://github.com/NoRUSbELARUS/hotel-review-sentiment-nlp)** — NLP pipeline on 20,491 hotel reviews: calibrated TF-IDF + `LinearSVC` (**ROC-AUC 0.990**, **macro-F1 0.938**) plus clause-aware aspect polarity analysis; Dockerized **FastAPI**, `pytest`, GitHub Actions CI.
+- **[Hotel Review Sentiment & Aspect Analysis](https://github.com/NoRUSbELARUS/hotel-review-sentiment-nlp)** — NLP pipeline on 20,491 hotel reviews: calibrated TF-IDF + `LinearSVC` (**ROC-AUC 0.990**, **macro-F1 0.938**) plus clause-aware aspect polarity analysis; Dockerized **FastAPI**, `pytest`, GitHub Actions CI.
 
 ## 🛠️ Tech Stack
 
