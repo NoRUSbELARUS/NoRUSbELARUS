@@ -28,7 +28,7 @@ I design and ship data-driven solutions — from raw, messy datasets to leakage-
 - comparing baselines against gradient boosting and tuning decision thresholds for business impact;
 - serving models as containerized REST services with tests, logging, and CI.
 
-Grounded in Computer Software Engineering at BSUIR, where I combine CS fundamentals with hands-on work on real datasets and production-style portfolio systems. Open to Data Science / ML Engineering opportunities.
+I combine CS fundamentals with hands-on work on real datasets and production-style portfolio systems. Open to Data Science / ML Engineering opportunities.
 
 ## 🚀 What I Do
 
