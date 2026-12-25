@@ -36,12 +36,34 @@ Open to **Data Science / Machine Learning Engineer** opportunities. English: **C
 - **[Hotel Booking Cancellation Predictor](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Leakage-free `HistGradientBoosting` pipeline on 119k bookings (**ROC-AUC 0.947**). Cost-sensitive threshold tuning (FN:FP = 4:1) boosted recall to **93.7%** and cut expected revenue loss by **33.6%**. Deployed as a Dockerized **FastAPI** service with `pytest` and GitHub Actions CI.
 - **[Airbnb NYC 2019 — Data Analysis](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Cleaned 48,895 listings, engineered 6 derived features, and built 7 visualizations quantifying pricing drivers (**2.3×** borough and room-type gaps).
 
-## 🧰 Tech Stack
+## 🛠️ Tech Stack
 
-**Languages:** Python, SQL  
-**ML & Analytics:** Scikit-learn, Pandas, NumPy, Feature Engineering, Cross-Validation, Cost-Sensitive Modeling, Model Evaluation, Matplotlib, Seaborn  
-**Deep Learning:** TensorFlow, Keras (CNNs, GANs)  
-**Data & Infrastructure:** PostgreSQL, FastAPI, Docker, Git, GitHub Actions (CI/CD), pytest, Linux
+**ML & Data Science**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square" alt="Seaborn" />
+</p>
+
+**Data & Infrastructure**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+
+**Additional:** SQL · Feature Engineering · Cross-Validation · Cost-Sensitive Modeling · Model Evaluation · CNNs · GANs · CI/CD · Java · Spring Boot
 
 ## 🎓 Education
 
