@@ -5,7 +5,7 @@ Data Scientist • ML Engineer
 </h3>
 
 <p align="center">
-  <a href="README.be.md" 🇧🇾 Беларуская</a>
+<a href="README.be.md">🇧🇾 Беларуская</a>
 </p>
 
 <p align="center">
