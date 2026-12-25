@@ -35,7 +35,6 @@ Open to **Data Science / Machine Learning Engineer** opportunities. English: **C
 
 - **[Hotel Booking Cancellation Predictor](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Leakage-free `HistGradientBoosting` pipeline on 119k bookings (**ROC-AUC 0.947**). Cost-sensitive threshold tuning (FN:FP = 4:1) boosted recall to **93.7%** and cut expected revenue loss by **33.6%**. Deployed as a Dockerized **FastAPI** service with `pytest` and GitHub Actions CI.
 - **[Airbnb NYC 2019 — Data Analysis](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Cleaned 48,895 listings, engineered 6 derived features, and built 7 visualizations quantifying pricing drivers (**2.3×** borough and room-type gaps).
-- **[Warehouse Management System](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Containerized Spring Boot REST API with PostgreSQL (7+ tables, relational constraints), Docker, GitHub Actions CI, and SonarCloud.
 
 ## 🧰 Tech Stack
 
