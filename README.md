@@ -1,34 +1,26 @@
 <h1 align="center">Evgeniy Yaskevich</h1>
 
 <h3 align="center">
-Data scientist • ML Engineer
+Data Scientist • ML Engineer
 </h3>
 
-
 <p align="center">
-<a href="https://www.linkedin.com/in/evgeniy-yaskevich-940b18416/?isSelfProfile=true">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://t.me/Yaskev111">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="mailto:norusbelarus@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <a href="https://www.linkedin.com/in/evgeniy-yaskevich-940b18416/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://t.me/Yaskev111">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+  </a>
+  <a href="mailto:norusbelarus@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ## 💫 About Me
 
-I design and ship data-driven solutions — from raw, messy datasets to leakage-safe pipelines, cost-aware model evaluation, and production-ready APIs. My focus is **tabular machine learning, exploratory data analysis, and end-to-end ML delivery**:
+I design and ship data-driven solutions — from raw, messy datasets to leakage-safe pipelines, cost-sensitive model evaluation, and containerized APIs. My focus is **tabular machine learning, exploratory data analysis, and end-to-end ML delivery**, combining Computer Science fundamentals with measurable, business-ready results.
 
-- turning business questions into measurable ML objectives and choosing metrics that reflect real costs;
-- building reproducible pipelines with preprocessing, feature engineering, and proper train/validation/test separation;
-- comparing baselines against gradient boosting and tuning decision thresholds for business impact;
-- serving models as containerized REST services with tests, logging, and CI.
-
-I combine CS fundamentals with hands-on work on real datasets and production-style portfolio systems. Open to Data Science / ML Engineering opportunities.
+Open to **Data Science / Machine Learning Engineer** opportunities. English: **C2 (EF SET 74/100)**.
 
 ## 🚀 What I Do
 
@@ -39,23 +31,21 @@ I combine CS fundamentals with hands-on work on real datasets and production-sty
 | **Production ML** | Scikit-learn `Pipeline`, FastAPI, Docker, `pytest`, GitHub Actions CI, reproducible artifacts |
 | **Deep Learning** | CNN and GAN architectures, TensorFlow / Keras, training & evaluation on image data |
 
+## 📌 Featured Projects
+
+- **[Hotel Booking Cancellation Predictor](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Leakage-free `HistGradientBoosting` pipeline on 119k bookings (**ROC-AUC 0.947**). Cost-sensitive threshold tuning (FN:FP = 4:1) boosted recall to **93.7%** and cut expected revenue loss by **33.6%**. Deployed as a Dockerized **FastAPI** service with `pytest` and GitHub Actions CI.
+- **[Airbnb NYC 2019 — Data Analysis](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Cleaned 48,895 listings, engineered 6 derived features, and built 7 visualizations quantifying pricing drivers (**2.3×** borough and room-type gaps).
+- **[Warehouse Management System](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Containerized Spring Boot REST API with PostgreSQL (7+ tables, relational constraints), Docker, GitHub Actions CI, and SonarCloud.
+
 ## 🧰 Tech Stack
 
-**Languages:** Python, SQL, Java, C#, JavaScript / TypeScript
-
-**Data & Analytics:** Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, PostgreSQL
-
-**Machine Learning:** Scikit-learn, HistGradientBoosting, Logistic Regression, Random Forest, Feature Engineering, Cross-Validation, Model Evaluation, ROC-AUC / F1, Cost-Sensitive Classification
-
-**Deep Learning:** TensorFlow, Keras, CNN, GAN
-
-**Infrastructure & Delivery:** FastAPI, Docker, REST APIs, Git, GitHub Actions, CI/CD, pytest, Linux (basics)
-
+**Languages:** Python, SQL  
+**ML & Analytics:** Scikit-learn, Pandas, NumPy, Feature Engineering, Cross-Validation, Cost-Sensitive Modeling, Model Evaluation, Matplotlib, Seaborn  
+**Deep Learning:** TensorFlow, Keras (CNNs, GANs)  
+**Data & Infrastructure:** PostgreSQL, FastAPI, Docker, Git, GitHub Actions (CI/CD), pytest, Linux
 
 ## 🎓 Education
 
-**BSUIR** — Belarusian State University of Informatics and Radioelectronics
-Faculty of Software Engineering, majoring in Software Engineering.
-
-Combining coursework in computer science fundamentals with hands-on practice on real datasets and pet projects.
-
+**BSUIR** — Belarusian State University of Informatics and Radioelectronics (2023 – 2027)  
+BSc in Computer Software Engineering  
+*Relevant coursework: Algorithms & Data Structures, Distributed Systems, Databases, OOP, Digital Signal Processing.*
