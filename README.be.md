@@ -20,15 +20,11 @@ Data Scientist • ML Engineer
   </a>
 </p>
 
----
-
 ## 💫 Пра мяне
 
-Я праектую і запускаю рашэнні на аснове даных — ад «брудных» набораў даных да пайплайнаў без уцечак (data leakage), ацэнкі мадэляў з улікам бізнес-страт і кантэйнерызаваных API. Мой фокус — **таблічнае машыннае навучанне, разведвальны аналіз даных (EDA) і паўнавартасная дастаўка ML-рашэнняў (end-to-end)**, спалучаючы фундаментальныя веды Computer Science з практычнымі, вымяральнымі вынікамі.
+Я праектую і запускаю рашэнні на аснове даных — ад «брудных» набораў даных да пайплайнаў без уцечак (data leakage), ацэнкі мадэляў з улікам бізнес-страт і кантэйнерызаваных API. Мой фокус — **таблічнае машыннае навучанне, разведвальны аналіз даных (EDA) і паўнавартасная дастаўка ML-рашэнняў (end-to-end)**, спалучаючы фундаментальныя веды Computer Science з вымяральнымі вынікамі, гатовымі для бізнесу.
 
 Адкрыты да прапаноў на пазіцыі **Data Science / Machine Learning Engineer**. Англійская мова: **C2 (EF SET 74/100)**.
-
----
 
 ## 🚀 Што я раблю
 
@@ -39,15 +35,10 @@ Data Scientist • ML Engineer
 | **Production ML** | Scikit-learn `Pipeline`, FastAPI, Docker, `pytest`, GitHub Actions CI, прайгравальныя артэфакты |
 | **Глыбокае навучанне (DL)** | Архітэктуры CNN і GAN, TensorFlow / Keras, навучанне і ацэнка мадэляў на відарысах |
 
----
-
 ## 📌 Выбраныя праекты
 
-- **[Hotel Booking Cancellation Predictor](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Пайплайн `HistGradientBoosting` без уцечак даных на 119 тыс. браніраванняў (**ROC-AUC 0.947**). Наладка парога па матрыцы страт (FN:FP = 4:1) павялічыла recall да **93.7%** і знізіла чаканыя страты выручкі на **33.6%**. Разгорнута як Docker-сэрвіс на **FastAPI** з `pytest` і GitHub Actions CI.
-- **[Airbnb NYC 2019 — Data Analysis](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Ачыстка 48 895 аб'яў, стварэнне 6 новых прыкмет і 7 візуалізацый для ацэнкі фактараў цанаўтварэння (розніца ў **2.3×** паміж раёнамі і тыпамі жылля).
-- **[Warehouse Management System](https://github.com/ТВОЙ_НИК/ССЫЛКА)** — Кантэйнерызаваны Spring Boot REST API з PostgreSQL (7+ табліц, рэляцыйныя абмежаванні), Docker, GitHub Actions CI і SonarCloud.
-
----
+- **[Hotel Booking Cancellation Predictor](https://github.com/NoRUSbELARUS/hotel-booking-cancellation)** — Пайплайн `HistGradientBoosting` без уцечак даных на 119 тыс. браніраванняў (**ROC-AUC 0.947**). Наладка парога па матрыцы страт (FN:FP = 4:1) павялічыла recall да **93.7%** і знізіла чаканыя страты выручкі на **33.6%**. Разгорнута як Docker-сэрвіс на **FastAPI** з `pytest` і GitHub Actions CI.
+- **[Airbnb NYC 2019 — Data Analysis](https://github.com/NoRUSbELARUS/nyc-airbnb-eda)** — Ачыстка 48 895 аб'яў, стварэнне 6 новых прыкмет і 7 візуалізацый для ацэнкі фактараў цанаўтварэння (розніца ў **2.3×** паміж раёнамі і тыпамі жылля).
 
 ## 🛠️ Тэхналагічны стэк
 
@@ -77,8 +68,6 @@ Data Scientist • ML Engineer
 </p>
 
 **Дадаткова:** SQL · Feature Engineering · Cross-Validation · Cost-Sensitive Modeling · Model Evaluation · CNNs · GANs · CI/CD · Java · Spring Boot
-
----
 
 ## 🎓 Адукацыя
 
