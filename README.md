@@ -72,5 +72,5 @@ Open to **Data Science / Machine Learning Engineer** opportunities. English: **C
 ## 🎓 Education
 
 **BSUIR** — Belarusian State University of Informatics and Radioelectronics (2023 – 2027)  
-BSc in Computer Software Engineering  
+BSc in Computer Software Engineering, Faculty of Computer Science and Networks  
 *Relevant coursework: Algorithms & Data Structures, Distributed Systems, Databases, OOP, Digital Signal Processing.*
